@@ -1,0 +1,61 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07603401",
+   "orgStudyIdInfo": {
+    "id": "DISC-1459-EAP-US"
+   },
+   "briefTitle": "Expanded Access Program of Bitopertin For Participants With EPP or XLP",
+   "officialTitle": "Expanded Access Program Protocol: Bitopertin (DISC-1459) For The Treatment of Erythropoietic Protoporphyria (EPP) and X-Linked Protoporphyria (XLP)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-05",
+   "overallStatus": "AVAILABLE",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "studyFirstSubmitDate": "2026-05-18",
+   "studyFirstSubmitQcDate": "2026-05-18",
+   "studyFirstPostDateStruct": {
+    "date": "2026-05-22",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-11-16",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-11-18",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Disc Medicine, Inc",
+    "class": "INDUSTRY"
+   }
+  },
+  "descriptionModule": {
+   "briefSummary": "The goal of this expanded access program is to provide bitopertin to patients with EPP and XLP who have no satisfactory treatment options available in the US and to learn if bitopertin is safe to treat EPP and XLP."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Erythropoietic Protoporphyria (EPP)",
+    "X-Linked Protoporphyria (XLP)"
+   ]
+  },
+  "designModule": {
+   "studyType": "EXPANDED_ACCESS"
+  },
+  "armsInterventionsModule": {
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "DISC-1459",
+     "otherNames": [
+      "Bitopertin",
+      "RO4917838"
+     ]
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}

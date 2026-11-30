@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-11-27",
+  "results": {
+   "skip": 0,
+   "limit": 5,
+   "total": 1
+  }
+ },
+ "results": [
+  {
+   "application_number": "ANDA202461",
+   "sponsor_name": "DR REDDYS LABS LTD",
+   "submissions": [
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "TA",
+     "submission_status_date": "20180904",
+     "submission_class_code": "UNKNOWN"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "No",
+     "brand_name": "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM",
+     "active_ingredients": [
+      {
+       "name": "ESOMEPRAZOLE MAGNESIUM",
+       "strength": "EQ 20MG BASE"
+      },
+      {
+       "name": "NAPROXEN",
+       "strength": "375MG"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "TABLET, DELAYED RELEASE",
+     "route": "ORAL",
+     "marketing_status": "None (Tentative Approval)",
+     "te_code": "AB"
+    },
+    {
+     "product_number": "002",
+     "reference_drug": "No",
+     "brand_name": "NAPROXEN AND ESOMEPRAZOLE MAGNESIUM",
+     "active_ingredients": [
+      {
+       "name": "ESOMEPRAZOLE MAGNESIUM",
+       "strength": "EQ 20MG BASE"
+      },
+      {
+       "name": "NAPROXEN",
+       "strength": "500MG"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "TABLET, DELAYED RELEASE",
+     "route": "ORAL",
+     "marketing_status": "None (Tentative Approval)",
+     "te_code": "AB"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Biotech desk coverage (public). Empty until phase 1 verifies each name against its latest
+# 10-Q; the working draft is kept privately until then. Single-company runs don't need this
+# file (`bankdesk brief TICKER` resolves the CIK from SEC's ticker map).
+sector: biotech
+companies: []

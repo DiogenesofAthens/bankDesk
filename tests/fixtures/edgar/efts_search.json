@@ -1,0 +1,118 @@
+{
+ "took": 21,
+ "timed_out": false,
+ "_shards": {
+  "total": 50,
+  "successful": 50,
+  "skipped": 0,
+  "failed": 0
+ },
+ "hits": {
+  "total": {
+   "value": 3,
+   "relation": "eq"
+  },
+  "max_score": 7.1,
+  "hits": [
+   {
+    "_index": "edgar_file",
+    "_id": "0001104659-25-120000:tm2531000d1_ex99-1.htm",
+    "_score": 7.1,
+    "_source": {
+     "ciks": [
+      "0001549595"
+     ],
+     "period_ending": "2025-12-09",
+     "file_num": [
+      "001-39398"
+     ],
+     "display_names": [
+      "Nurix Therapeutics, Inc.  (NRIX)  (CIK 0001549595)"
+     ],
+     "xsl": null,
+     "sequence": 2,
+     "root_forms": [
+      "8-K"
+     ],
+     "file_date": "2025-12-10",
+     "biz_states": [
+      "CA"
+     ],
+     "sics": [
+      "2834"
+     ],
+     "form": "8-K",
+     "adsh": "0001104659-25-120000",
+     "film_num": [
+      "251234567"
+     ],
+     "biz_locations": [
+      "San Francisco, CA"
+     ],
+     "file_type": "EX-99.1",
+     "file_description": "EXHIBIT 99.1",
+     "inc_states": [
+      "DE"
+     ],
+     "items": [
+      "7.01",
+      "9.01"
+     ]
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001549595-26-000101:nrix-20260831.htm",
+    "_score": 5.0,
+    "_source": {
+     "ciks": [
+      "0001549595"
+     ],
+     "period_ending": "2026-08-31",
+     "display_names": [
+      "Nurix Therapeutics, Inc.  (NRIX)  (CIK 0001549595)"
+     ],
+     "root_forms": [
+      "10-Q"
+     ],
+     "file_date": "2026-10-08",
+     "form": "10-Q",
+     "adsh": "0001549595-26-000101",
+     "file_type": "10-Q",
+     "file_description": "10-Q",
+     "items": [],
+     "sequence": 1
+    }
+   },
+   {
+    "_index": "edgar_file",
+    "_id": "0001104659-26-099001:tm2626001d1_ex99-1.htm",
+    "_score": 4.0,
+    "_source": {
+     "ciks": [
+      "0001549595"
+     ],
+     "period_ending": "2026-10-08",
+     "display_names": [
+      "Nurix Therapeutics, Inc.  (NRIX)  (CIK 0001549595)"
+     ],
+     "root_forms": [
+      "8-K"
+     ],
+     "file_date": "2026-10-08",
+     "form": "8-K",
+     "adsh": "0001104659-26-099001",
+     "file_type": "EX-99.1",
+     "file_description": "EX-99.1",
+     "items": [
+      "2.02",
+      "9.01"
+     ],
+     "sequence": 2
+    }
+   }
+  ]
+ },
+ "aggregations": {},
+ "query": {}
+}

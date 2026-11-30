@@ -4,8 +4,17 @@ internal/
 # Secrets (API keys, the SEC User-Agent contact)
 .env
 .env.*
+!.env.example
 *.key
 
 __pycache__/
 .venv/
 .DS_Store
+
+# Local HTTP cache and run output (run logs carry costs, which stay private)
+.cache/
+runs/
+.pytest_cache/
+*.egg-info/
+dist/
+.bankdesk/

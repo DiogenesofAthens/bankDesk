@@ -1,0 +1,125 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT01565850",
+   "orgStudyIdInfo": {
+    "id": "GS-US-299-0102"
+   },
+   "briefTitle": "D/C/F/TAF Versus COBI-boosted DRV Plus FTC/TDF in HIV-1 Infected, Antiretroviral Treatment Naive Adults",
+   "officialTitle": "A Phase 2, Randomized, Double-Blinded Study of the Safety and Efficacy of Darunavir/Cobicistat/Emtricitabine/GS-7340 Single Tablet Regimen Versus Cobicistat-boosted Darunavir Plus Emtricitabine/Tenofovir Disoproxil Fumarate Fixed Dose Combination in HIV-1 Infected, Antiretroviral Treatment Naive Adults"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2016-03",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2012-04"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2013-01",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2014-02",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2012-03-27",
+   "studyFirstSubmitQcDate": "2012-03-27",
+   "studyFirstPostDateStruct": {
+    "date": "2012-03-29",
+    "type": "ESTIMATED"
+   },
+   "resultsFirstSubmitDate": "2016-03-11",
+   "resultsFirstSubmitQcDate": "2016-03-11",
+   "resultsFirstPostDateStruct": {
+    "date": "2016-04-11",
+    "type": "ESTIMATED"
+   },
+   "dispFirstSubmitDate": "2013-11-25",
+   "dispFirstSubmitQcDate": "2013-11-25",
+   "dispFirstPostDateStruct": {
+    "date": "2013-12-19",
+    "type": "ESTIMATED"
+   },
+   "lastUpdateSubmitDate": "2016-03-11",
+   "lastUpdatePostDateStruct": {
+    "date": "2016-04-11",
+    "type": "ESTIMATED"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Gilead Sciences",
+    "class": "INDUSTRY"
+   }
+  },
+  "descriptionModule": {
+   "briefSummary": "This study is to evaluate the safety and efficacy darunavir/cobicistat/emtricitabine/tenofovir alafenamide (D/C/F/TAF) fixed dose combination (FDC) tablet versus darunavir (DRV)+cobicistat (COBI)+emtricitabine (FTC)/tenofovir disoproxil fumarate (TDF) in HIV-1 infected, antiretroviral treatment-naive adults as determined by the achievement of HIV-1 RNA \\< 50 copies/mL at Week 24."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Acquired Immunodeficiency Syndrome",
+    "HIV Infections"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollmentInfo": {
+    "count": 153,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "D/C/F/TAF"
+    },
+    {
+     "type": "DRUG",
+     "name": "DRV",
+     "otherNames": [
+      "Prezista®"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "COBI",
+     "otherNames": [
+      "Tybost®",
+      "GS-9350"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "FTC/TDF",
+     "otherNames": [
+      "Truvada®"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "D/C/F/TAF Placebo"
+    },
+    {
+     "type": "DRUG",
+     "name": "DRV Placebo"
+    },
+    {
+     "type": "DRUG",
+     "name": "COBI Placebo"
+    },
+    {
+     "type": "DRUG",
+     "name": "FTC/TDF Placebo"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

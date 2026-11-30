@@ -1,0 +1,22 @@
+# The biotech desk. A sector is configuration: this file, coverage.yaml, rules.yaml,
+# template.yaml and analyst.md. Adding a sector should need no code change.
+sector: biotech
+name: Biotech desk
+description: >-
+  US-listed biotech companies, large caps and clinical-stage. Briefs cover cash and runway,
+  the pipeline, upcoming catalysts, partnerships and financing, and what changed.
+
+# Public data sources this desk reads. Each is a platform source type with its own tools.
+sources: [edgar, ctgov, openfda]
+
+models:
+  lead: claude-opus-5-5
+  analyst: claude-sonnet-5-5
+
+# Hard dollar caps (list prices), set on every Managed Agents session.
+budgets:
+  analyst_session_usd: 5.00
+  desk_session_usd: 40.00
+
+# Brief revisions: how many times the analyst may resubmit after a failed check.
+max_check_rounds: 3

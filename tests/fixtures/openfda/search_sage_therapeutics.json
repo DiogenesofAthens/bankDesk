@@ -1,0 +1,264 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-11-27",
+  "results": {
+   "skip": 0,
+   "limit": 100,
+   "total": 5
+  }
+ },
+ "results": [
+  {
+   "application_number": "NDA020074",
+   "sponsor_name": "SAGENT PHARMS",
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "No",
+     "brand_name": "HALOPERIDOL",
+     "active_ingredients": [
+      {
+       "name": "HALOPERIDOL",
+       "strength": "5MG in 10ML VIALS"
+      }
+     ],
+     "dosage_form": "INJECTABLE",
+     "route": "INJECTION",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "submissions": []
+  },
+  {
+   "application_number": "NDA219935",
+   "sponsor_name": "SAGENT",
+   "submissions": [
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20250716",
+     "review_priority": "STANDARD",
+     "submission_class_code": "TYPE 5",
+     "submission_class_code_description": "Type 5 - New Formulation or New Manufacturer"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "FAMOTIDINE",
+     "active_ingredients": [
+      {
+       "name": "FAMOTIDINE",
+       "strength": "20MG/5ML (4MG/ML)"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "SOLUTION",
+     "route": "INTRAVENOUS",
+     "marketing_status": "Discontinued"
+    },
+    {
+     "product_number": "002",
+     "reference_drug": "Yes",
+     "brand_name": "FAMOTIDINE",
+     "active_ingredients": [
+      {
+       "name": "FAMOTIDINE",
+       "strength": "40MG/10ML (4MG/ML)"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "SOLUTION",
+     "route": "INTRAVENOUS",
+     "marketing_status": "Discontinued"
+    },
+    {
+     "product_number": "003",
+     "reference_drug": "Yes",
+     "brand_name": "FAMOTIDINE",
+     "active_ingredients": [
+      {
+       "name": "FAMOTIDINE",
+       "strength": "200MG/50ML (4MG/ML)"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "SOLUTION",
+     "route": "INTRAVENOUS",
+     "marketing_status": "Discontinued"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "NDA219935"
+    ],
+    "brand_name": [
+     "FAMOTIDINE"
+    ],
+    "generic_name": [
+     "FAMOTIDINE"
+    ],
+    "manufacturer_name": [
+     "Sagent Pharmaceuticals"
+    ]
+   }
+  },
+  {
+   "application_number": "NDA211371",
+   "sponsor_name": "SAGE THERAP SUPERNUS",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "11",
+     "submission_status": "AP",
+     "submission_status_date": "20250123",
+     "review_priority": "N/A",
+     "submission_class_code": "REMS",
+     "submission_class_code_description": "REMS"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "10",
+     "submission_status": "AP",
+     "submission_status_date": "20231017",
+     "review_priority": "N/A",
+     "submission_class_code": "REMS",
+     "submission_class_code_description": "REMS"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "ZULRESSO",
+     "active_ingredients": [
+      {
+       "name": "BREXANOLONE",
+       "strength": "100MG/20ML (5MG/ML)"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "SOLUTION",
+     "route": "INTRAVENOUS",
+     "marketing_status": "Discontinued"
+    }
+   ]
+  },
+  {
+   "application_number": "NDA208385",
+   "sponsor_name": "SAGENT PHARMS INC",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "11",
+     "submission_status": "AP",
+     "submission_status_date": "20250430",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "7",
+     "submission_status": "AP",
+     "submission_status_date": "20220207",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "DAPTOMYCIN",
+     "active_ingredients": [
+      {
+       "name": "DAPTOMYCIN",
+       "strength": "350MG/VIAL"
+      }
+     ],
+     "reference_standard": "Yes",
+     "dosage_form": "POWDER",
+     "route": "INTRAVENOUS",
+     "marketing_status": "Prescription",
+     "te_code": "AP"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "NDA208385"
+    ],
+    "brand_name": [
+     "DAPTOMYCIN"
+    ],
+    "generic_name": [
+     "DAPTOMYCIN"
+    ],
+    "manufacturer_name": [
+     "Sagent Pharmaceuticals"
+    ]
+   }
+  },
+  {
+   "application_number": "NDA021669",
+   "sponsor_name": "SAGE PRODS",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "23",
+     "submission_status": "AP",
+     "submission_status_date": "20170906",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "21",
+     "submission_status": "AP",
+     "submission_status_date": "20160607",
+     "review_priority": "STANDARD",
+     "submission_class_code": "MANUF (CMC)",
+     "submission_class_code_description": "Manufacturing (CMC)"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "CHLORHEXIDINE GLUCONATE",
+     "active_ingredients": [
+      {
+       "name": "CHLORHEXIDINE GLUCONATE",
+       "strength": "2%"
+      }
+     ],
+     "reference_standard": "Yes",
+     "dosage_form": "CLOTH",
+     "route": "TOPICAL",
+     "marketing_status": "Over-the-counter"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "NDA021669"
+    ],
+    "brand_name": [
+     "CHLORHEXIDINE GLUCONATE"
+    ],
+    "generic_name": [
+     "CHLORHEXIDINE GLUCONATE"
+    ],
+    "manufacturer_name": [
+     "Sage Products LLC"
+    ]
+   }
+  }
+ ]
+}

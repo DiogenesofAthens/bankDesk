@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-11-27",
+  "results": {
+   "skip": 0,
+   "limit": 5,
+   "total": 1
+  }
+ },
+ "results": [
+  {
+   "application_number": "NDA203100",
+   "sponsor_name": "GILEAD SCIENCES INC",
+   "submissions": [
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20120827",
+     "review_priority": "STANDARD",
+     "submission_class_code": "TYPE 1/4",
+     "submission_class_code_description": "Type 1 - New Molecular Entity and Type 4 - New Combination"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "29",
+     "submission_status": "AP",
+     "submission_status_date": "20170504",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "35",
+     "submission_status": "AP",
+     "submission_status_date": "20200821",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20130215",
+     "review_priority": "STANDARD",
+     "submission_class_code": "MANUF (CMC)",
+     "submission_class_code_description": "Manufacturing (CMC)"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "STRIBILD",
+     "active_ingredients": [
+      {
+       "name": "COBICISTAT",
+       "strength": "150MG"
+      },
+      {
+       "name": "ELVITEGRAVIR",
+       "strength": "150MG"
+      },
+      {
+       "name": "EMTRICITABINE",
+       "strength": "200MG"
+      },
+      {
+       "name": "TENOFOVIR DISOPROXIL FUMARATE",
+       "strength": "300MG"
+      }
+     ],
+     "reference_standard": "Yes",
+     "dosage_form": "TABLET",
+     "route": "ORAL",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "NDA203100"
+    ],
+    "brand_name": [
+     "STRIBILD"
+    ],
+    "generic_name": [
+     "ELVITEGRAVIR, COBICISTAT, EMTRICITABINE, AND TENOFOVIR DISOPROXIL FUMARATE"
+    ],
+    "manufacturer_name": [
+     "Gilead Sciences, Inc."
+    ]
+   }
+  }
+ ]
+}

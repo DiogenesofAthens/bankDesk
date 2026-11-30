@@ -1,0 +1,158 @@
+{
+ "cik": "1549595",
+ "entityType": "operating",
+ "sic": "2834",
+ "sicDescription": "Pharmaceutical Preparations",
+ "ownerOrg": "03 Life Sciences",
+ "insiderTransactionForOwnerExists": 0,
+ "insiderTransactionForIssuerExists": 1,
+ "name": "Nurix Therapeutics, Inc.",
+ "tickers": [
+  "NRIX"
+ ],
+ "exchanges": [
+  "Nasdaq"
+ ],
+ "ein": "000000000",
+ "description": "",
+ "website": "",
+ "investorWebsite": "",
+ "category": "Large accelerated filer",
+ "fiscalYearEnd": "1130",
+ "stateOfIncorporation": "DE",
+ "stateOfIncorporationDescription": "DE",
+ "addresses": {},
+ "phone": "",
+ "flags": "",
+ "formerNames": [
+  {
+   "name": "Nurix Inc",
+   "from": "2012-01-01T00:00:00.000Z",
+   "to": "2018-03-01T00:00:00.000Z"
+  }
+ ],
+ "filings": {
+  "recent": {
+   "accessionNumber": [
+    "0001549595-26-000101",
+    "0001104659-26-099001",
+    "0001549595-26-000090",
+    "0001549595-26-000070",
+    "0001549595-26-000020",
+    "0001104659-25-120000"
+   ],
+   "filingDate": [
+    "2026-10-08",
+    "2026-10-08",
+    "2026-09-15",
+    "2026-07-10",
+    "2026-01-28",
+    "2025-12-10"
+   ],
+   "reportDate": [
+    "2026-08-31",
+    "2026-10-08",
+    "",
+    "2026-05-31",
+    "2025-11-30",
+    "2025-12-09"
+   ],
+   "acceptanceDateTime": [
+    "2026-10-08T16:05:11.000Z",
+    "2026-10-08T16:01:02.000Z",
+    "2026-09-15T18:00:00.000Z",
+    "2026-07-10T16:10:00.000Z",
+    "2026-01-28T16:30:00.000Z",
+    "2025-12-10T07:00:00.000Z"
+   ],
+   "form": [
+    "10-Q",
+    "8-K",
+    "4",
+    "10-Q",
+    "10-K",
+    "8-K"
+   ],
+   "items": [
+    "",
+    "2.02,9.01",
+    "",
+    "",
+    "",
+    "7.01,9.01"
+   ],
+   "primaryDocument": [
+    "nrix-20260831.htm",
+    "tm2626001d1_8k.htm",
+    "xslF345X05/wk-form4_1.xml",
+    "nrix-20260531.htm",
+    "nrix-20251130.htm",
+    "tm2531000d1_8k.htm"
+   ],
+   "primaryDocDescription": [
+    "10-Q",
+    "8-K",
+    "PRIMARY DOCUMENT",
+    "10-Q",
+    "10-K",
+    "8-K"
+   ],
+   "act": [
+    "34",
+    "34",
+    "34",
+    "34",
+    "34",
+    "34"
+   ],
+   "fileNumber": [
+    "001-39398",
+    "001-39398",
+    "001-39398",
+    "001-39398",
+    "001-39398",
+    "001-39398"
+   ],
+   "filmNumber": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "size": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "isXBRL": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "isInlineXBRL": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  "files": [
+   {
+    "name": "CIK0001549595-submissions-001.json",
+    "filingCount": 2,
+    "filingFrom": "2020-07-24",
+    "filingTo": "2025-10-09"
+   }
+  ]
+ }
+}

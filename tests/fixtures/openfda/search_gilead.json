@@ -1,0 +1,300 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-11-27",
+  "results": {
+   "skip": 0,
+   "limit": 100,
+   "total": 5,
+   "note_trimmed": "fixture trimmed from a live response; total adjusted to the records kept"
+  }
+ },
+ "results": [
+  {
+   "application_number": "NDA203100",
+   "sponsor_name": "GILEAD SCIENCES INC",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "36",
+     "submission_status": "AP",
+     "submission_status_date": "20210909",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "35",
+     "submission_status": "AP",
+     "submission_status_date": "20200821",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "STRIBILD",
+     "active_ingredients": [
+      {
+       "name": "COBICISTAT",
+       "strength": "150MG"
+      },
+      {
+       "name": "ELVITEGRAVIR",
+       "strength": "150MG"
+      },
+      {
+       "name": "EMTRICITABINE",
+       "strength": "200MG"
+      },
+      {
+       "name": "TENOFOVIR DISOPROXIL FUMARATE",
+       "strength": "300MG"
+      }
+     ],
+     "reference_standard": "Yes",
+     "dosage_form": "TABLET",
+     "route": "ORAL",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "NDA203100"
+    ],
+    "brand_name": [
+     "STRIBILD"
+    ],
+    "generic_name": [
+     "ELVITEGRAVIR, COBICISTAT, EMTRICITABINE, AND TENOFOVIR DISOPROXIL FUMARATE"
+    ],
+    "manufacturer_name": [
+     "Gilead Sciences, Inc."
+    ]
+   }
+  },
+  {
+   "application_number": "NDA021449",
+   "sponsor_name": "GILEAD",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "24",
+     "submission_status": "AP",
+     "submission_status_date": "20181228",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "22",
+     "submission_status": "AP",
+     "submission_status_date": "20140220",
+     "review_priority": "PRIORITY",
+     "submission_class_code": "MANUF (CMC)",
+     "submission_class_code_description": "Manufacturing (CMC)"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "HEPSERA",
+     "active_ingredients": [
+      {
+       "name": "ADEFOVIR DIPIVOXIL",
+       "strength": "10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "TABLET",
+     "route": "ORAL",
+     "marketing_status": "Discontinued",
+     "te_code": "AB"
+    }
+   ]
+  },
+  {
+   "application_number": "NDA021937",
+   "sponsor_name": "GILEAD SCIENCES",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "44",
+     "submission_status": "AP",
+     "submission_status_date": "20191029",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "43",
+     "submission_status": "AP",
+     "submission_status_date": "20180725",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "ATRIPLA",
+     "active_ingredients": [
+      {
+       "name": "EFAVIRENZ",
+       "strength": "600MG"
+      },
+      {
+       "name": "EMTRICITABINE",
+       "strength": "200MG"
+      },
+      {
+       "name": "TENOFOVIR DISOPROXIL FUMARATE",
+       "strength": "300MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "TABLET",
+     "route": "ORAL",
+     "marketing_status": "Discontinued",
+     "te_code": "AB"
+    }
+   ]
+  },
+  {
+   "application_number": "NDA214787",
+   "sponsor_name": "GILEAD SCIENCES INC",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "33",
+     "submission_status": "AP",
+     "submission_status_date": "20260729",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "32",
+     "submission_status": "AP",
+     "submission_status_date": "20251007",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "002",
+     "reference_drug": "Yes",
+     "brand_name": "VEKLURY",
+     "active_ingredients": [
+      {
+       "name": "REMDESIVIR",
+       "strength": "100MG/20ML (5MG/ML)"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "SOLUTION",
+     "route": "INTRAVENOUS",
+     "marketing_status": "Discontinued"
+    },
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "VEKLURY",
+     "active_ingredients": [
+      {
+       "name": "REMDESIVIR",
+       "strength": "100MG/VIAL"
+      }
+     ],
+     "reference_standard": "Yes",
+     "dosage_form": "POWDER",
+     "route": "INTRAVENOUS",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "NDA214787"
+    ],
+    "brand_name": [
+     "VEKLURY"
+    ],
+    "generic_name": [
+     "REMDESIVIR"
+    ],
+    "manufacturer_name": [
+     "Gilead Sciences, Inc."
+    ]
+   }
+  },
+  {
+   "application_number": "BLA761115",
+   "sponsor_name": "IMMUNOMEDICS INC",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "64",
+     "submission_status": "AP",
+     "submission_status_date": "20260624",
+     "review_priority": "STANDARD",
+     "submission_class_code": "EFFICACY",
+     "submission_class_code_description": "Efficacy"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "63",
+     "submission_status": "AP",
+     "submission_status_date": "20260624",
+     "review_priority": "STANDARD",
+     "submission_class_code": "EFFICACY",
+     "submission_class_code_description": "Efficacy"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "TBD",
+     "brand_name": "TRODELVY",
+     "active_ingredients": [
+      {
+       "name": "SACITUZUMAB GOVITECAN-HZIY",
+       "strength": "180MG"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "INJECTABLE",
+     "route": "INJECTION",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "BLA761115"
+    ],
+    "brand_name": [
+     "TRODELVY"
+    ],
+    "generic_name": [
+     "SACITUZUMAB GOVITECAN"
+    ],
+    "manufacturer_name": [
+     "Gilead Sciences, Inc."
+    ]
+   }
+  }
+ ]
+}

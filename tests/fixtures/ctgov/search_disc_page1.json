@@ -1,0 +1,149 @@
+{
+ "totalCount": 11,
+ "nextPageToken": "ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxuYvih1fIanD6SuP08FCfCFfbS8dVK1CI",
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05883748",
+     "orgStudyIdInfo": {
+      "id": "DISC-1459-501"
+     },
+     "briefTitle": "HELIOS: Open-Label, Long-Term Extension Study to Investigate the Safety, Tolerability, and Efficacy of DISC-1459 (Bitopertin) in Participants With EPP or XLP",
+     "officialTitle": "HELIOS: An Open-Label, Long-Term Study to Investigate the Safety, Tolerability, and Efficacy of DISC-1459 (Bitopertin) in Participants With Erythropoietic Protoporphyria (EPP) or X-Linked Protoporphyria (XLP)"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2025-12",
+     "overallStatus": "ACTIVE_NOT_RECRUITING",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": true,
+      "nctId": "NCT07603401",
+      "statusForNctId": "AVAILABLE"
+     },
+     "startDateStruct": {
+      "date": "2023-08-31",
+      "type": "ACTUAL"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-06",
+      "type": "ESTIMATED"
+     },
+     "completionDateStruct": {
+      "date": "2028-06",
+      "type": "ESTIMATED"
+     },
+     "studyFirstSubmitDate": "2023-05-22",
+     "studyFirstSubmitQcDate": "2023-05-22",
+     "studyFirstPostDateStruct": {
+      "date": "2023-06-01",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-11-23",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-11-25",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Disc Medicine, Inc",
+      "class": "INDUSTRY"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Erythropoietic Protoporphyria"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 230,
+      "type": "ESTIMATED"
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "DISC-1459",
+       "otherNames": [
+        "Bitopertin",
+        "RO4917838"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "DISC-1459",
+       "otherNames": [
+        "Bitopertin",
+        "RO4917838"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07603401",
+     "orgStudyIdInfo": {
+      "id": "DISC-1459-EAP-US"
+     },
+     "briefTitle": "Expanded Access Program of Bitopertin For Participants With EPP or XLP",
+     "officialTitle": "Expanded Access Program Protocol: Bitopertin (DISC-1459) For The Treatment of Erythropoietic Protoporphyria (EPP) and X-Linked Protoporphyria (XLP)"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2026-05",
+     "overallStatus": "AVAILABLE",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "studyFirstSubmitDate": "2026-05-18",
+     "studyFirstSubmitQcDate": "2026-05-18",
+     "studyFirstPostDateStruct": {
+      "date": "2026-05-22",
+      "type": "ACTUAL"
+     },
+     "lastUpdateSubmitDate": "2026-11-16",
+     "lastUpdatePostDateStruct": {
+      "date": "2026-11-18",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Disc Medicine, Inc",
+      "class": "INDUSTRY"
+     }
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Erythropoietic Protoporphyria (EPP)",
+      "X-Linked Protoporphyria (XLP)"
+     ]
+    },
+    "designModule": {
+     "studyType": "EXPANDED_ACCESS"
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "DISC-1459",
+       "otherNames": [
+        "Bitopertin",
+        "RO4917838"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

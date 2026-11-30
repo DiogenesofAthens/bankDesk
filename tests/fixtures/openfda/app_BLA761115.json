@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-11-27",
+  "results": {
+   "skip": 0,
+   "limit": 5,
+   "total": 1
+  }
+ },
+ "results": [
+  {
+   "application_number": "BLA761115",
+   "sponsor_name": "IMMUNOMEDICS INC",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "58",
+     "submission_status": "AP",
+     "submission_status_date": "20241122",
+     "review_priority": "PRIORITY",
+     "submission_class_code": "EFFICACY",
+     "submission_class_code_description": "Efficacy"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "64",
+     "submission_status": "AP",
+     "submission_status_date": "20260624",
+     "review_priority": "STANDARD",
+     "submission_class_code": "EFFICACY",
+     "submission_class_code_description": "Efficacy"
+    },
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20200422",
+     "review_priority": "PRIORITY",
+     "submission_class_code": "TYPE 1",
+     "submission_class_code_description": "Type 1 - New Molecular Entity"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "63",
+     "submission_status": "AP",
+     "submission_status_date": "20260624",
+     "review_priority": "STANDARD",
+     "submission_class_code": "EFFICACY",
+     "submission_class_code_description": "Efficacy"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "TBD",
+     "brand_name": "TRODELVY",
+     "active_ingredients": [
+      {
+       "name": "SACITUZUMAB GOVITECAN-HZIY",
+       "strength": "180MG"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "INJECTABLE",
+     "route": "INJECTION",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "BLA761115"
+    ],
+    "brand_name": [
+     "TRODELVY"
+    ],
+    "generic_name": [
+     "SACITUZUMAB GOVITECAN"
+    ],
+    "manufacturer_name": [
+     "Gilead Sciences, Inc."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+# Checker rules for the biotech desk. The checker is code; these rules configure it.
+# A brief publishes only if every fact ties and every rule passes.
+
+publish:
+  min_tie_rate: 1.0          # every fact must tie to its source
+
+facts:
+  allowed_kinds: [xbrl, ctgov, document, openfda, derived]
+  document:
+    allowed_hosts: [www.sec.gov]   # press releases are cited from the 8-K's EX-99.1 on EDGAR
+  xbrl:
+    # Balance-sheet and cash-flow values must come from the latest period the company has
+    # reported for that concept, so a brief can't quietly use stale numbers.
+    require_latest_period: [cash_and_equivalents, marketable_securities, cash_and_investments, operating_cash_flow]
+
+# Named metrics: which source kinds and concepts/fields each may use. A fact that names a
+# metric must satisfy its entry. Facts without a metric are checked only against the source.
+metrics:
+  cash_and_equivalents:
+    kinds: [xbrl]
+    concepts:
+      - us-gaap:CashAndCashEquivalentsAtCarryingValue
+      - us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+  marketable_securities:
+    kinds: [xbrl]
+    concepts:
+      - us-gaap:MarketableSecuritiesCurrent
+      - us-gaap:MarketableSecuritiesNoncurrent
+      - us-gaap:AvailableForSaleSecuritiesDebtSecuritiesCurrent
+      - us-gaap:AvailableForSaleSecuritiesDebtSecuritiesNoncurrent
+      - us-gaap:ShortTermInvestments
+      - us-gaap:LongTermInvestments
+      - us-gaap:MarketableSecurities
+      - us-gaap:AvailableForSaleSecuritiesDebtSecurities
+  cash_and_investments:
+    kinds: [xbrl, derived]
+    concepts:
+      - us-gaap:CashCashEquivalentsAndShortTermInvestments
+    derived_input_metrics: [cash_and_equivalents, marketable_securities]
+  operating_cash_flow:
+    kinds: [xbrl]
+    concepts:
+      - us-gaap:NetCashProvidedByUsedInOperatingActivities
+  net_income:
+    kinds: [xbrl]
+    concepts:
+      - us-gaap:NetIncomeLoss
+  revenue:
+    kinds: [xbrl]
+    concepts:
+      - us-gaap:Revenues
+      - us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax
+  shares_outstanding:
+    kinds: [xbrl]
+    concepts:
+      - dei:EntityCommonStockSharesOutstanding
+  quarterly_operating_burn:
+    kinds: [derived, xbrl]
+    concepts:
+      - us-gaap:NetCashProvidedByUsedInOperatingActivities
+    derived_input_metrics: [operating_cash_flow]
+  runway_quarters:
+    kinds: [derived]
+    derived_input_metrics: [cash_and_equivalents, marketable_securities, cash_and_investments, quarterly_operating_burn, operating_cash_flow]
+  trial_phase:
+    kinds: [ctgov]
+    fields: [phase]
+  trial_status:
+    kinds: [ctgov]
+    fields: [overall_status]
+  trial_primary_completion:
+    kinds: [ctgov]
+    fields: [primary_completion_date, primary_completion_date_type]
+  trial_enrollment:
+    kinds: [ctgov]
+    fields: [enrollment, enrollment_type]
+  catalyst_date:
+    kinds: [document]
+    # The citation must be the most recent company filing that mentions the subject (e.g.
+    # the drug name) together with one of these terms; an older filing's date may be stale.
+    require_latest_mention: true
+    mention_terms: [PDUFA, target action date, topline, data readout, BLA, NDA, sBLA, sNDA, MAA]
+  fda_action:
+    kinds: [openfda, document]
+
+prose:
+  forbid_bare_numbers: true  # numbers and dates in text must be {F#} slots
+  allowed_phrases: [type 1 diabetes, type 2 diabetes, type 1, type 2, COVID-19, 22q11.2,
+                    '505(b)(2)', '505(b)(1)', '351(a)', '351(k)']
+  # Facts only: no investment calls, no price targets, no medical or scientific judgments.
+  banned_patterns:
+    - '\b(strong )?(buy|sell|hold) (rating|recommendation)\b'
+    - '\bprice target\b'
+    - '\b(outperform|underperform|overweight|underweight|market perform)\b'
+    - '\b(undervalued|overvalued|upside|downside)\b'
+    - '\bwe (recommend|believe|expect|think)\b'
+    - '\b(investors should|attractive entry)\b'
+    - '\b(safe and effective|efficacious|promising|best-in-class|game[- ]chang\w*|breakthrough potential)\b'
+    - '\b(likely|unlikely) to (succeed|fail|be approved|win approval)\b'

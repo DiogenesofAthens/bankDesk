@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-11-27",
+  "results": {
+   "skip": 0,
+   "limit": 5,
+   "total": 1
+  }
+ },
+ "results": [
+  {
+   "application_number": "NDA021449",
+   "sponsor_name": "GILEAD",
+   "submissions": [
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "5",
+     "submission_status": "AP",
+     "submission_status_date": "20060428",
+     "review_priority": "UNKNOWN",
+     "submission_class_code": "EFFICACY",
+     "submission_class_code_description": "Efficacy"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "3",
+     "submission_status": "AP",
+     "submission_status_date": "20040819",
+     "review_priority": "UNKNOWN",
+     "submission_class_code": "EFFICACY",
+     "submission_class_code_description": "Efficacy"
+    },
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20020920",
+     "review_priority": "PRIORITY",
+     "submission_class_code": "TYPE 1",
+     "submission_class_code_description": "Type 1 - New Molecular Entity"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "Yes",
+     "brand_name": "HEPSERA",
+     "active_ingredients": [
+      {
+       "name": "ADEFOVIR DIPIVOXIL",
+       "strength": "10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "TABLET",
+     "route": "ORAL",
+     "marketing_status": "Discontinued",
+     "te_code": "AB"
+    }
+   ]
+  }
+ ]
+}

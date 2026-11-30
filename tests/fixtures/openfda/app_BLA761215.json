@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-11-27",
+  "results": {
+   "skip": 0,
+   "limit": 5,
+   "total": 1
+  }
+ },
+ "results": [
+  {
+   "application_number": "BLA761215",
+   "sponsor_name": "ELI LILLY CO",
+   "submissions": [
+    {
+     "submission_type": "ORIG",
+     "submission_number": "2",
+     "submission_status": "AP",
+     "submission_status_date": "20221116",
+     "review_priority": "STANDARD",
+     "submission_class_code": "TYPE 2",
+     "submission_class_code_description": "Type 2 - New Active Ingredient"
+    },
+    {
+     "submission_type": "SUPPL",
+     "submission_number": "5",
+     "submission_status": "AP",
+     "submission_status_date": "20240809",
+     "review_priority": "STANDARD",
+     "submission_class_code": "LABELING",
+     "submission_class_code_description": "Labeling"
+    },
+    {
+     "submission_type": "ORIG",
+     "submission_number": "1",
+     "submission_status": "AP",
+     "submission_status_date": "20211217",
+     "review_priority": "STANDARD",
+     "submission_class_code": "TYPE 2",
+     "submission_class_code_description": "Type 2 - New Active Ingredient"
+    }
+   ],
+   "products": [
+    {
+     "product_number": "001",
+     "reference_drug": "No",
+     "brand_name": "REZVOGLAR",
+     "active_ingredients": [
+      {
+       "name": "INSULIN GLARGINE-AGLR",
+       "strength": "3ML(100UNITS/ML)"
+      }
+     ],
+     "reference_standard": "No",
+     "dosage_form": "INJECTABLE",
+     "route": "INJECTION",
+     "marketing_status": "Prescription"
+    }
+   ],
+   "openfda": {
+    "application_number": [
+     "BLA761215"
+    ],
+    "brand_name": [
+     "REZVOGLAR KWIKPEN"
+    ],
+    "generic_name": [
+     "INSULIN GLARGINE-AGLR"
+    ],
+    "manufacturer_name": [
+     "Eli Lilly and Company"
+    ]
+   }
+  }
+ ]
+}

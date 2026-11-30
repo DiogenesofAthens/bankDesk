@@ -1,0 +1,38 @@
+# The biotech brief: one page, facts only. Sections in order.
+sections:
+  - key: cash_runway
+    title: Cash and runway
+    required: true
+    guidance: >-
+      Cash, cash equivalents and marketable securities at the latest balance-sheet date (XBRL),
+      operating cash flow for the latest reported period, and runway in quarters at the
+      current burn (a derived fact). Quarterly burn from year-to-date cash flow is the
+      difference of two YTD facts in the same fiscal year; mind non-calendar fiscal years.
+      If operating cash flow is positive, report it and skip runway.
+  - key: pipeline
+    title: Pipeline
+    required: true
+    table_columns: [Asset, Indication, Phase, Trial status, Next readout]
+    guidance: >-
+      One row per clinical asset in the latest 10-K/10-Q pipeline. Phase and trial status come
+      from the registered trial (ClinicalTrials.gov, cite the NCT record). Next readout comes
+      from the company's own words in a filing (a quote), or the trial's primary completion
+      date, labelled as such. Large caps: the assets with a catalyst inside 12 months.
+  - key: catalysts
+    title: Upcoming catalysts
+    required: true
+    guidance: >-
+      FDA decision (PDUFA) dates, data readouts and conference presentations, each quoted from
+      the most recent company filing that mentions it. Say plainly if there are none.
+  - key: partnerships_financing
+    title: Partnerships and financing
+    required: true
+    guidance: >-
+      Collaborations, licensing, M&A and capital raises disclosed in filings, with amounts and
+      dates quoted. Say plainly if there were none in the last four quarters.
+  - key: changes
+    title: What changed since the last brief
+    required: true
+    guidance: >-
+      New filings, trial-record changes and FDA actions since the previous brief. On the first
+      brief, say it's the first. If nothing changed, say so; never invent news.

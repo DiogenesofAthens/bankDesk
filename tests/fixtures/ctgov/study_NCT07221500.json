@@ -1,0 +1,79 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT07221500",
+   "orgStudyIdInfo": {
+    "id": "NX-5948-201"
+   },
+   "briefTitle": "A Study of NX-5948 in Adults With CLL/SLL Previously Treated With a Bruton's Tyrosine Kinase Inhibitor and a B-cell Lymphoma-2 Inhibitor (DAYBreak CLL-201)",
+   "officialTitle": "A Single-arm, Phase 2, Open-label, Multicenter Study to Evaluate NX-5948 in Adults With Relapsed/Refractory (R/R) Chronic Lymphocytic Leukemia (CLL) or Small Lymphocytic Lymphoma (SLL) Previously Exposed to a Bruton's Tyrosine Kinase Inhibitor (BTKi) and a B-cell Lymphoma-2 Inhibitor (BCL-2i)"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2026-11",
+   "overallStatus": "RECRUITING",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2025-10-15",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2028-01",
+    "type": "ESTIMATED"
+   },
+   "completionDateStruct": {
+    "date": "2030-10",
+    "type": "ESTIMATED"
+   },
+   "studyFirstSubmitDate": "2025-10-24",
+   "studyFirstSubmitQcDate": "2025-10-24",
+   "studyFirstPostDateStruct": {
+    "date": "2025-10-28",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2026-11-13",
+   "lastUpdatePostDateStruct": {
+    "date": "2026-11-16",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "leadSponsor": {
+    "name": "Nurix Therapeutics, Inc.",
+    "class": "INDUSTRY"
+   }
+  },
+  "descriptionModule": {
+   "briefSummary": "This is a study for patients with relapsed/refractory (R/R) chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL) who have previously received treatment with a BTK inhibitor (covalent and non-covalent) and a BCL-2 inhibitor. The main purpose of this study is to test if NX-5948 (bexobrutideg) works to treat patients with CLL/SLL. Participation could last up to 5 years, and possibly longer, if the disease does not progress."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Chronic Lymphocytic Leukemia (CLL)",
+    "Small Lymphocytic Lymphoma (SLL)"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE2"
+   ],
+   "enrollmentInfo": {
+    "count": 100,
+    "type": "ESTIMATED"
+   }
+  },
+  "armsInterventionsModule": {
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "NX-5948",
+     "otherNames": [
+      "Bexobrutideg"
+     ]
+    }
+   ]
+  }
+ },
+ "hasResults": false
+}
