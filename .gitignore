@@ -1,0 +1,11 @@
+# Private planning, drafts and the failure log: its own private repo (bankDeskInternal)
+internal/
+
+# Secrets (API keys, the SEC User-Agent contact)
+.env
+.env.*
+*.key
+
+__pycache__/
+.venv/
+.DS_Store
